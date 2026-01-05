@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register for Webinar</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body class="register-body">
+  <div class="register-container">
+    <div class="register-form">
+      <h2>Webinar Registration</h2>
+      <form id="paymentForm">
+        <label>Full Name</label>
+        <input type="text" placeholder="Full Name" required />
+        <label>Email</label>
+        <input type="email" placeholder="Email" required />
+        <label>Phone (WhatsApp)</label>
+        <input type="tel" placeholder="+91" required />
+        <label>Current Profession</label>
+        <input type="text" placeholder="Your Profession" required />
+        <label>Years of Experience</label>
+        <div class="radio-group">
+          <label><input type="radio" name="exp" required /> No Experience</label>
+          <label><input type="radio" name="exp" /> 0–2 years</label>
+          <label><input type="radio" name="exp" /> 2–5 years</label>
+          <label><input type="radio" name="exp" /> 5–10 years</label>
+        </div>
+        <button type="submit" class="primary-btn">Payment</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
